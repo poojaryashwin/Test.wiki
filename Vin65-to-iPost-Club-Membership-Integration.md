@@ -29,4 +29,4 @@ Vin65 to iPost Club Membership Integration
     10. To System: iPost
     
 
-**3. A**
+**3. Architecture**
