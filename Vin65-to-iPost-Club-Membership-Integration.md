@@ -89,3 +89,5 @@ Vin65 to iPost Club Membership Integration
             Password: TBD
 
 **6. Data Mappings**
+
+        Please click on the link to find the mapping details [Club Membership Mapping](https://github.com/poojaryashwin/Test/wiki/Club-Membership-Mapping)
