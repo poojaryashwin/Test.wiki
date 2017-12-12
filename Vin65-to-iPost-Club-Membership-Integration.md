@@ -29,10 +29,18 @@ Vin65 to iPost Club Membership Integration
     10. To System: iPost
     
 
-**3. Architecture**
+**3. Data Integration Flow**
     
-    a
-    
-    b
+    1. The interface will run at a scheduled frequency.
+    2. MuleSoft will call Vin65 SOAP webservice by passing the required input request.
+    3. In the input request, DateModifiedFrom will be the previous run date.
+    4. The previous run date will be saved in Object Store and will be updated for every run.
+    5. The response from Vin65 SOAP will be validated.
+    6. Valid data will be posted to iPost API.
+    7. If any error occurs, it will be handled and notification will be sent to respective teams.
 
-**4. B**
+**4. Vin65 and iPost Structures**
+
+**5. C**
+
+**6. D**
