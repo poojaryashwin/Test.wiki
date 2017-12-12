@@ -74,6 +74,18 @@ Vin65 to iPost Club Membership Integration
 
         iPost Schema: TBD
 
-**5. C**
+**5. Component Design**
 
-**6. D**
+        1. Vin65 Instances
+            Environment: Prod
+            URL: TBD
+            UserName: TBD
+            Password: TBD
+
+        2. iPost Instances
+            Environment: Prod
+            URL: TBD
+            UserName: TBD
+            Password: TBD
+
+**6. Data Mappings**
