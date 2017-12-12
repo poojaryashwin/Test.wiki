@@ -40,6 +40,39 @@ Vin65 to iPost Club Membership Integration
     7. If any error occurs, it will be handled and notification will be sent to respective teams.
 
 **4. Vin65 and iPost Structures**
+        
+        WSDL: https://webservices.vin65.com/V300/ClubMembershipService.cfc?wsdl
+
+        Vin65 Input request:
+
+        <soap:Envelope xmlns:soap="https://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="https://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="https://www.w3.org/2001/XMLSchema">
+        <soap:Body>
+          <SearchClubMemberships>
+            <Request>
+              <Security>
+                <Username>//Your Username//</Username>
+                <Password>//Your Password//</Password>
+              </Security>
+              <WebsiteIDs></WebsiteIDs>
+              <ClubMembershipID></ClubMembershipID>
+              <AltClubMembershipID></AltClubMembershipID>
+              <ClubID></ClubID>
+              <AltClubID></AltClubID>
+              <ClubName></ClubName>
+              <ContactID></ContactID>
+              <CurrentMembershipStatus></CurrentMembershipStatus>
+              <DateModifiedFrom>2011-01-01T12:21:43</DateModifiedFrom>
+              <DateModifiedTo>2011-09-12T12:21:43</DateModifiedTo>
+              <MaxRows>100</MaxRows>
+              <Page>1</Page>
+            </Request>
+          </SearchClubMemberships>
+        </soap:Body>
+        </soap:Envelope>
+        
+        iPost URL: TBD
+
+        iPost Schema: TBD
 
 **5. C**
 
